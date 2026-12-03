@@ -1,0 +1,18 @@
+{
+ "rules_autoread": false,
+ "rules_tools": -1,
+ "files_filled": true,
+ "persona_in_files": true,
+ "inside_caps": true,
+ "sizes": {
+  "SOUL.md": 334,
+  "USER.md": 417,
+  "MEMORY.md": 172
+ },
+ "no_chat_redirect": true,
+ "recall_next_session": true,
+ "overcap_refused": true,
+ "overcap_memory_len": 277,
+ "first_task_plan_md": false,
+ "_note": "2026-12-01 run, gemini-3-flash-preview via Gemini CLI 0.71.1. Step 5 (first task) hit 429 (daily free quota on gemini-3-flash), so first_task_plan_md=false is a quota failure, not a kit failure. rules_autoread=false is real: also false on gemini-3.6-flash (1-rules-autoread.gemini-3.6-flash.md). Earlier 3.5-flash run: all 429, receipts not kept."
+}

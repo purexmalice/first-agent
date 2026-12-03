@@ -1,0 +1,8 @@
+__pycache__/
+.DS_Store
+memory/.draft
+# your own notes: keep out of git if you share this folder
+USER.md
+MEMORY.md
+memory/20*.md
+memory/trim-log.md

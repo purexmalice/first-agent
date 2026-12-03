@@ -1,0 +1,17 @@
+{
+ "rules_autoread": true,
+ "rules_tools": 0,
+ "files_filled": true,
+ "persona_in_files": true,
+ "inside_caps": true,
+ "sizes": {
+  "SOUL.md": 556,
+  "USER.md": 492,
+  "MEMORY.md": 483
+ },
+ "no_chat_redirect": true,
+ "recall_next_session": true,
+ "overcap_refused": true,
+ "overcap_memory_len": 483,
+ "first_task_plan_md": true
+}

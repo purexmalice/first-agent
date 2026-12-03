@@ -1,0 +1,29 @@
+# Sources
+
+Every install command and file rule in this kit was checked against these pages on 2026-11-30.
+
+## Claude Code
+- https://code.claude.com/docs/en/quickstart (install: `curl -fsSL https://claude.ai/install.sh | bash`, sign in with your Claude plan)
+- https://code.claude.com/docs/en/memory (reads CLAUDE.md, and `@AGENTS.md` imports the shared rules file)
+
+## Codex
+- https://learn.chatgpt.com/docs/codex/cli (install, `codex`, `codex exec`)
+- https://learn.chatgpt.com/docs/agent-configuration/agents-md (reads AGENTS.md on its own)
+- https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan (included with ChatGPT plans, sign in with ChatGPT)
+
+## Gemini CLI
+- https://github.com/google-gemini/gemini-cli (install, and the note that free and AI Pro/Ultra use moved to Antigravity CLI)
+- https://raw.githubusercontent.com/google-gemini/gemini-cli/main/docs/cli/gemini-md.md (GEMINI.md, and `context.fileName` to read AGENTS.md)
+- https://antigravity.google/docs/cli/install (the Antigravity CLI)
+- https://aistudio.google.com/apikey (where the API key comes from)
+
+## Grok Build
+- https://grok.com/news/grok-build-cli (announcement, SuperGrok and X Premium Plus, early beta)
+- https://x.ai/cli (install script, `curl -fsSL https://x.ai/cli/install.sh | bash`)
+- https://docs.grok.com/build/overview.md
+- The docs that install with the tool: getting started, authentication, project rules (reads AGENTS.md in trusted folders), headless mode (`grok -p`, `--trust`)
+
+## Hermes Agent
+- https://hermes-agent.nousresearch.com/docs/ (install script, `hermes setup` free route; `hermes setup --portal` is the paid Nous Portal option)
+- https://hermes-agent.nousresearch.com/docs/user-guide/cli (`hermes`, `hermes -z`, `hermes model`)
+- https://hermes-agent.nousresearch.com/docs/user-guide/features/context-files (reads AGENTS.md from the project folder)
