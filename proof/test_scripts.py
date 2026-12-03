@@ -140,5 +140,11 @@ gem = open(os.path.join(KIT, "HOW-TO-GEMINI-CLI.md"), encoding="utf-8").read()
 check("Gemini guide gives export for Mac/Linux and $env: for PowerShell", 'export GEMINI_API_KEY=' in gem and '$env:GEMINI_API_KEY=' in gem)
 for g in ("HOW-TO-CLAUDE-CODE.md", "HOW-TO-CODEX.md", "HOW-TO-GEMINI-CLI.md", "HOW-TO-GROK-BUILD.md", "HOW-TO-HERMES.md", "README.md"):
     t = open(os.path.join(KIT, g), encoding="utf-8").read()
-    check(f"{g} states Python 3.9+ for Windows with winget and py --version", "winget install Python.Python.3.12" in t and "py --version" in t and "3.9" in t)
+    check(f"{g} says the agent handles Python, and tells nobody to winget", ("agent" in t and "Python" in t) and "winget" not in t)
+for g in ("README.md", "HOW-TO-CODEX.md", "HOW-TO-CLAUDE-CODE.md"):
+    t = open(os.path.join(KIT, g), encoding="utf-8").read()
+    main = t.split("## If you're comfortable with the terminal")[0].split("## Already use a terminal agent?")[0]
+    check(f"{g} main path has no curl, npm, irm, winget or terminal install", not any(w in main for w in ("curl ", "npm ", "irm ", "winget", "PowerShell", "Never used a terminal")))
+ag = open(os.path.join(KIT, "AGENTS.md"), encoding="utf-8").read()
+check("AGENTS.md tells the agent to walk the user through a missing Python", "walk them through" in ag and "python.org" in ag and len(ag) <= 3000)
 sys.exit(0 if ok else 1)

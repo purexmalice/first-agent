@@ -1,62 +1,37 @@
 # Make your first agent with Claude Code
 
-Get it from the official page: https://code.claude.com/docs/en/quickstart
-The command in Step 1 is the same one that page gives.
+Claude Code is Anthropic's agent. It's the Code tab inside the Claude desktop app. You never type a command. Your agent runs the commands for you, and asks first.
 
-Claude Code is Anthropic's agent. It signs in with a paid Claude plan (Pro, Max, Team or Enterprise) or a Claude Console account.
+Official page: https://code.claude.com/docs/en/desktop-quickstart
 
-On Claude Free? Claude Code isn't included. Open `README.md` and pick a free agent, like Hermes, instead.
+It needs a paid Claude plan: Pro, Max, Ultra, Team or Enterprise. Claude Free doesn't include it. On Free, open `README.md` and pick a free agent instead.
 
-## Step 1: Install
+## Step 1: Download the app
 
-Terminal, Mac, Linux or WSL:
+Download the Claude desktop app from the official page above and install it like any other app:
 
-```
-curl -fsSL https://claude.ai/install.sh | bash
-```
+- Mac: https://claude.ai/claude-code/desktop-download?platform=mac
+- Windows: https://claude.ai/claude-code/desktop-download?platform=win-x64
 
-Windows PowerShell:
+Linux is in beta. The official page covers it.
 
-```
-irm https://claude.ai/install.ps1 | iex
-```
+## Step 2: Sign in
 
-Open a new terminal window, then check it worked:
+Open the app and sign in with your Claude account.
 
-```
-claude --version
-```
+## Step 3: Open the kit folder
 
-Windows only: the kit's helper scripts need Python 3.9 or newer. In PowerShell, run:
+Unzip the kit and put the folder somewhere you'll find it (Documents is fine). In the app, open the **Code** tab. Pick **Local**, then choose **Open folder** and pick the kit folder. Pick the one folder only, not your whole computer.
 
-```
-winget install Python.Python.3.12
-```
+The docs describe dragging files into the prompt, and don't say a folder can be dropped in. Use **Open folder**.
 
-Open a new PowerShell window and check it:
-
-```
-py --version
-```
-
-No winget? Install Python from python.org and tick "Add python.exe to PATH". Where this kit says `python3`, type `py`. On a Mac, the first time it needs Python, a pop-up may offer to install the Command Line Tools. Click Install and wait for it to finish.
-
-## Step 2: Open your agent's folder
-
-```
-cd path/to/your/agent-folder
-claude
-```
-
-The first time, it asks you to sign in. Pick your Claude account and finish in your browser.
-
-## Step 3: It reads your rules by itself
-
-This folder has a `CLAUDE.md` with one line, `@AGENTS.md`. Claude Code reads `CLAUDE.md` at the start of every session, and that line pulls in the rules.
+The kit has a `CLAUDE.md` with one line, `@AGENTS.md`. Claude Code reads it at the start of every session, and that line pulls in the rules.
 
 ## Step 4: First run
 
-Paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files, choose Yes. It only touches files in this kit folder, and you can read each change before you accept it. When it's done, open `USER.md` and see your own words in it.
+Paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files or run something, read what it wants and choose Yes only if you understand it. Keep the approval prompts on. An approved command can reach anything your account can, so the folder is a habit, not a lock. When it's done, open `USER.md` and see your own words in it.
+
+The kit has a few small helper scripts. Your agent runs them, not you. If one needs Python and your computer doesn't have it, the agent will tell you in plain words and walk you through installing it.
 
 ## Step 5: Make it do something real
 
@@ -70,15 +45,30 @@ You'll see a new `plan.md` appear. That's an agent working on your files.
 
 ## Step 6: Tomorrow
 
-Type `/exit`. Open it again in the same folder and ask: "What do you know about me?"
+Close the app. Open it again, open the same folder in the Code tab, and ask: "What do you know about me?"
 
 ## Optional: a nudge that never forgets
 
-Claude Code can remind the agent to do its learning step after every reply. Copy the `hooks` block from `claude/settings-snippet.json` into `.claude/settings.json` in this folder. On Windows, change `python3` to `py` in its command. To turn it off, delete the block.
+Claude Code can remind the agent to do its learning step after every reply. Ask your agent: "Add the hooks block from `claude/settings-snippet.json` to `.claude/settings.json`." It does the edit for you. To turn it off, ask it to remove the block.
 
-## Handy commands
+## Handy things to ask
 
-- `python3 scripts/budget.py` shows how full each file is.
-- `python3 scripts/search_notes.py "words"` searches your daily notes.
-- On Windows, type `py` instead of `python3`.
+- Ask your agent to run the size checker (`scripts/budget.py`) to see how full each file is.
+- Ask it to search your daily notes. It runs `scripts/search_notes.py` for you.
 - Say "run skill-trim" once a month to tidy memory.
+
+## If you're comfortable with the terminal
+
+The terminal is the text window that comes with your computer, where you type commands instead of clicking. You don't need it for any of the steps above. If you'd rather use Claude Code there, the vendor's page is https://code.claude.com/docs/en/quickstart. On Mac, Linux or WSL the install line is:
+
+```
+curl -fsSL https://claude.ai/install.sh | bash
+```
+
+On Windows PowerShell it's:
+
+```
+irm https://claude.ai/install.ps1 | iex
+```
+
+Then `cd` into the kit folder and run `claude`. Sign in when it asks.

@@ -1,5 +1,7 @@
 # Make your first agent with Hermes Agent
 
+**This one runs in a terminal.** A terminal is the text window that comes with your computer, where you type commands instead of clicking. If you've never used one, use Codex (`HOW-TO-CODEX.md`) or Claude Code (`HOW-TO-CLAUDE-CODE.md`) instead. They're apps you download and click. Hermes also has a desktop app on its site, but we haven't tested it for this kit.
+
 Get it from the official page: https://hermes-agent.nousresearch.com/docs/getting-started/installation
 The command in Step 1 is the same one that page gives.
 
@@ -25,19 +27,7 @@ Open a new terminal window, then check it worked:
 hermes --version
 ```
 
-Windows only: the kit's helper scripts need Python 3.9 or newer. In PowerShell, run:
-
-```
-winget install Python.Python.3.12
-```
-
-Open a new PowerShell window and check it:
-
-```
-py --version
-```
-
-No winget? Install Python from python.org and tick "Add python.exe to PATH". Where this kit says `python3`, type `py`. On a Mac, the first time it needs Python, a pop-up may offer to install the Command Line Tools. Click Install and wait for it to finish.
+Python: the kit's helper scripts need it. Your agent runs them, not you. If Python's missing, the agent says so in plain words and walks you through installing it.
 
 ## Step 2: Connect a model
 

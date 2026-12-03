@@ -27,3 +27,12 @@ Change: every HOW-TO now opens with "Get it from the official page: <url>. The c
 - Claude: "VERDICT: use it with changes". "The Claude one matches Anthropic's official command." It still said it couldn't confirm the others, which a chat with no web access can't do.
 
 No new real problems. Memory saving stays on by default.
+
+## Round 5 (2026-12-02): app-first guides, no terminal on the main path
+
+Change: README, HOW-TO-CODEX and HOW-TO-CLAUDE-CODE now start with "download the app" (ChatGPT desktop app with Codex inside; Claude desktop app, Code tab), open the kit folder, paste the setup prompt. The terminal install lines moved to a box at the bottom. Gemini CLI, Grok Build and Hermes moved under "Already use a terminal agent?". The agent runs the helper scripts and walks the user through Python if it's missing (AGENTS.md). Run method as round 3, via proof/fresh-chat-2026-12-02/run_round.py. Full replies in `r5/`.
+
+- Claude: "VERDICT: use it". "I'd use the Claude or ChatGPT desktop app, check for hidden files first, and skip the optional extras."
+- ChatGPT: "VERDICT: use it with changes". "I'd install the AI app directly from its official website". It also said "The terminal installation commands download and immediately run software. I wouldn't make that the starting route for you." That's now the bottom box, not the route.
+
+Real problems fixed after this round: the Claude guide said it "only touches files in this kit folder", which is too strong (an approved command can reach anything your account can). It now says to read each request, approve only what you understand, and that the folder is a habit, not a lock. The Codex guide got the same line. Claude couldn't recognise learn.chatgpt.com, so the Codex guide now says it's OpenAI's own ChatGPT docs. The zip was rebuilt after these two wording fixes, so the shipped zip differs from the one r5 read by those lines only.

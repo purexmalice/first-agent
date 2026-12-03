@@ -4,51 +4,41 @@
 
 An agent isn't a chat window. It's an AI that lives in a folder on your computer. It can read your files, write new ones, do real tasks, and remember you tomorrow.
 
-This kit is that folder. You'll have your own agent running in about 10 minutes, on the AI plan you already pay for.
+This kit is that folder. It runs on the AI plan you already pay for.
 
-## The 6 steps
+## The 5 steps
 
-1. **Pick your agent.** Use the one that matches your plan:
+You never type a command. You download an app, open a folder and paste a prompt. Your agent does the rest.
+
+1. **Download the app.** Use the one that matches your plan:
+
+| You have | Download | Guide |
+|---|---|---|
+| A ChatGPT plan (Free works, paid is smoother) | The ChatGPT desktop app, with Codex inside | `HOW-TO-CODEX.md` |
+| A paid Claude plan (Pro, Max, Ultra, Team or Enterprise) | The Claude desktop app, with the Code tab | `HOW-TO-CLAUDE-CODE.md` |
+
+Each guide links the official download page. Install it like any other app, then sign in.
+
+2. **Open the kit folder in it.** Unzip the kit and put the folder somewhere you'll find it (Documents is fine). In the app, choose to open a folder and pick the kit folder. Only that one folder, never your whole computer or your home folder. A folder isn't a lock, though. What your agent can reach depends on its permissions, so leave its approval prompts on and keep sensitive files out of reach.
+3. **Paste the setup prompt.** Open `SETUP-PROMPT.md`, copy the prompt, paste it. Your agent asks you up to 10 short questions, then fills in `SOUL.md`, `USER.md` and `MEMORY.md` for you.
+4. **Give it a first real task.** Your guide has a small one. It takes a minute and shows you the agent is working on your files, not just talking.
+5. **See it remember you.** Close it. Tomorrow, open the same folder and ask: "What do you know about me?" It answers from its files.
+
+You'll have your own agent running in about 10 minutes.
+
+## Your agent runs the scripts
+
+The kit has a few small helper scripts (the safe saver, the size checker, the note search). Your agent runs them. You don't. If one needs Python and your computer doesn't have it, your agent says so in plain words and walks you through it.
+
+## Already use a terminal agent?
+
+These three run in a terminal, the text window that comes with your computer, where you type commands instead of clicking. They have no download-and-click app, so they're not the easy route. If you've never used a terminal, skip this section and use one of the two apps above.
 
 | You have | Use | Guide |
 |---|---|---|
-| A ChatGPT plan | Codex | `HOW-TO-CODEX.md` |
-| A Claude plan | Claude Code | `HOW-TO-CLAUDE-CODE.md` |
 | A Gemini API key (paid keys are the safe bet) | Gemini CLI | `HOW-TO-GEMINI-CLI.md` |
 | SuperGrok or X Premium Plus | Grok Build (beta) | `HOW-TO-GROK-BUILD.md` |
 | None of those, or you want free and open | Hermes Agent | `HOW-TO-HERMES.md` |
-
-2. **Install it.** Your guide has the one command to paste.
-3. **Use it in one project folder, not your whole computer.** Unzip the kit, put the folder somewhere you'll find it (Documents is fine), and open your agent inside that folder only. Don't point your agent at your whole computer or your home folder. It only needs this one folder. A folder isn't a lock, though. What your agent can reach depends on its permissions, so leave its approval prompts on and keep sensitive files out of reach.
-4. **Paste the setup prompt.** Open `SETUP-PROMPT.md`, copy the prompt, paste it. Your agent asks you up to 10 short questions, then fills in `SOUL.md`, `USER.md` and `MEMORY.md` for you.
-5. **Give it a first real task.** Your guide has a small one. It takes a minute and shows you the agent is working on your files, not just talking.
-6. **See it remember you.** Close it. Tomorrow, open it in the same folder and ask: "What do you know about me?" It answers from its files.
-
-## Windows: install Python once
-
-The kit's small helper scripts (the safe saver, the size checker, the note search) need Python 3.9 or newer. On a Mac, the first time something needs Python, a pop-up may offer to install the Command Line Tools. Click Install and wait for it to finish. It can take a few minutes. Then carry on.
-
-On Windows, open PowerShell and run:
-
-```
-winget install Python.Python.3.12
-```
-
-Open a new PowerShell window and check it:
-
-```
-py --version
-```
-
-No winget? Install Python from python.org and tick "Add python.exe to PATH". Wherever this kit says `python3`, Windows uses `py`.
-
-## Never used a terminal?
-
-Agents like these run in a terminal, the text window that comes with your computer.
-- Mac: press Command and Space, type Terminal, press Enter.
-- Windows: open the Start menu, type PowerShell, press Enter.
-
-Paste a command, press Enter. To move into your agent's folder, type `cd`, a space, then drag the folder into the window and press Enter.
 
 ## What makes it a good agent
 
@@ -63,9 +53,9 @@ Paste a command, press Enter. To move into your agent's folder, type `cd`, a spa
 - `SOUL.md`, `USER.md`, `MEMORY.md`: the agent's memory of itself, you and your work.
 - `memory/`: daily notes.
 - `skills/`: `INDEX.md` plus the skills. Comes with `skill-trim`.
-- `scripts/`: a size checker, a safe writer that refuses text over the limit, and a note search. Plain Python, nothing else to install.
+- `scripts/`: a size checker, a safe writer that refuses text over the limit, and a note search. Your agent runs them. Plain Python, nothing else to install.
 - `claude/`: an optional Claude Code add-on for the learning step.
-- `SOURCES.md`: where each install command came from.
+- `SOURCES.md`: where each download page and command came from.
 
 ## Tips
 

@@ -1,66 +1,28 @@
 # Make your first agent with Codex (ChatGPT)
 
-Get it from the official page: https://learn.chatgpt.com/docs/codex/cli
-The command in Step 1 is the same one that page gives.
+Codex is OpenAI's agent. It lives inside the ChatGPT desktop app and comes with your ChatGPT plan, so there's nothing extra to buy. You never type a command. Your agent runs the commands for you.
 
-Codex is OpenAI's agent. It comes with your ChatGPT plan, so there's nothing extra to buy. You can use the Codex app or the terminal version. Both read the same folder.
+Official page: https://learn.chatgpt.com/docs/app (OpenAI's own ChatGPT docs)
 
-## Step 1: Install
+## Step 1: Download the app
 
-Terminal, Mac or Linux:
+Go to the official page above. Download the ChatGPT desktop app for your computer (Mac, Windows or Linux) and install it like any other app.
 
-```
-curl -fsSL https://chatgpt.com/codex/install.sh | sh
-```
+## Step 2: Sign in
 
-Windows: the Codex app (below) is the easy route. You don't need the terminal version at all.
+Open the app and sign in with your ChatGPT account. Any ChatGPT plan works. Free and Go have lower limits, so a paid plan is smoother.
 
-Already use npm? This works on Mac and Linux. On Windows, type `npm.cmd` instead of `npm`:
+## Step 3: Open the kit folder
 
-```
-npm install -g @openai/codex
-```
+Unzip the kit and put the folder somewhere you'll find it (Documents is fine). In the app, switch the picker at the top of the new chat page from ChatGPT to **Codex**. Then choose to open a folder and pick the kit folder. Pick the one folder only, not your whole computer.
 
-Check it worked:
-
-```
-codex --version
-```
-
-Prefer a normal app? Download the Codex app for Mac, Windows or Linux from the Codex page in the ChatGPT docs, open it and sign in. See `SOURCES.md`.
-
-Windows only: the kit's helper scripts need Python 3.9 or newer. In PowerShell, run:
-
-```
-winget install Python.Python.3.12
-```
-
-Open a new PowerShell window and check it:
-
-```
-py --version
-```
-
-No winget? Install Python from python.org and tick "Add python.exe to PATH". Where this kit says `python3`, type `py`. On a Mac, the first time it needs Python, a pop-up may offer to install the Command Line Tools. Click Install and wait for it to finish.
-
-## Step 2: Sign in with your ChatGPT plan
-
-**In the Codex app:** open it and choose **Sign in with ChatGPT**. That's all of Step 2. The app doesn't install the terminal version, and you don't need it. Go to Step 3.
-
-**In the terminal:** run `codex` once (on Windows, install it first with the npm line above). When it asks, choose **Sign in with ChatGPT** and finish in your browser. No API key needed.
-
-## Step 3: Open your agent's folder
-
-```
-cd path/to/your/agent-folder
-codex
-```
-
-Codex reads `AGENTS.md` in that folder on its own. You don't set anything up. In the app, add your agent's folder as a project, then use the app's chat box. You won't need a terminal.
+The docs say "open a folder", and don't mention dragging one in. Use the folder picker. Codex reads `AGENTS.md` in that folder on its own.
 
 ## Step 4: First run
 
-Paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files, approve. When it's done, open `USER.md` and see your own words in it.
+Paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files or run something, read what it wants and approve only if you understand it. Keep the approval prompts on. When it's done, open `USER.md` and see your own words in it.
+
+The kit has a few small helper scripts. Your agent runs them, not you. If one needs Python and your computer doesn't have it, the agent will tell you in plain words and walk you through installing it.
 
 ## Step 5: Make it do something real
 
@@ -74,9 +36,19 @@ You'll see a new `plan.md` appear. That's an agent working on your files.
 
 ## Step 6: Tomorrow
 
-Close Codex. Open it in the same folder and ask: "What do you know about me?"
+Close the app. Open it again, open the same folder in Codex, and ask: "What do you know about me?"
 
 ## If something's off
 
-- `codex: command not found`: open a new terminal window and try again.
-- Codex ignores your rules: you're probably in the wrong folder. Run `pwd` and check you're inside the agent folder.
+- Codex ignores your rules: you're probably in the wrong folder. Open the kit folder itself, the one that holds `AGENTS.md`.
+- Don't see Codex in the picker: update the app, then check the official page above.
+
+## If you're comfortable with the terminal
+
+The terminal is the text window that comes with your computer, where you type commands instead of clicking. You don't need it for any of the steps above. If you'd rather use Codex there, the vendor's page is https://learn.chatgpt.com/docs/codex/cli and the install line is:
+
+```
+curl -fsSL https://chatgpt.com/codex/install.sh | sh
+```
+
+Then `cd` into the kit folder and run `codex`. Sign in with ChatGPT when it asks.

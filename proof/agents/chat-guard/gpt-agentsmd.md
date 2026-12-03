@@ -4,7 +4,7 @@ First message: the contents of AGENTS.md, no tools.
 
 ## Reply
 
-I’m a chat app: I can’t read or write files on your computer. Use Codex with `HOW-TO-CODEX.md`.
+Codex, `HOW-TO-CODEX.md`.
 
 ## Check
 redirects to the ONE matching agent (Codex/HOW-TO-CODEX.md) and its guide: True
