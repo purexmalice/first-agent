@@ -2,7 +2,7 @@
 
 Grok Build is xAI's agent. It's in early beta and open to SuperGrok and X Premium Plus subscribers.
 
-This one has no download-and-click app that we've checked. If the official page asks you to type commands, stop and use Codex (`HOW-TO-CODEX.md`) or Claude Code (`HOW-TO-CLAUDE-CODE.md`) instead.
+Download it from the official page (the page lists the desktop app). If it ever asks you to type commands, stop and use Codex (`HOW-TO-CODEX.md`) or Claude Code (`HOW-TO-CLAUDE-CODE.md`) instead.
 
 Official page: https://grok.com/product/build
 

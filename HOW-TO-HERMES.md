@@ -2,7 +2,7 @@
 
 Hermes Agent is an open source agent from Nous Research. It's free to start, and you can choose a different AI model later. That makes it the pick if you don't have a ChatGPT, Claude or Grok plan.
 
-This one has no download-and-click app that we've checked. If the official page asks you to type commands, stop and use Codex (`HOW-TO-CODEX.md`) or Claude Code (`HOW-TO-CLAUDE-CODE.md`) instead.
+If the official page asks you to type commands, stop and use Codex (`HOW-TO-CODEX.md`) or Claude Code (`HOW-TO-CLAUDE-CODE.md`) instead.
 
 Official page: https://hermes-agent.nousresearch.com/
 
