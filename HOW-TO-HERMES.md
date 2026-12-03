@@ -20,13 +20,13 @@ Unzip the kit and open that one folder in Hermes. It reads `AGENTS.md` in the fo
 
 ## Step 4: First run
 
-Paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files or run something, read what it wants and approve only if you understand it. Keep the approval prompts on. When it's done, open `USER.md` and see your own words in it.
+Say: **Set me up.** Your agent reads `AGENTS.md` and starts the interview itself. Answer its questions. When it asks to edit files or run something, read what it wants and approve only if you understand it. Keep the approval prompts on. When it's done, open `USER.md` and see your own words in it.
 
 The kit has a few small helper scripts. Your agent runs them, not you. If one needs Python and your computer doesn't have it, the agent will tell you in plain words and walk you through it.
 
 ## Step 5: Make it do something real
 
-Paste this:
+Say this:
 
 ```
 Look at the files in this folder and tell me, in 5 lines, what you know about me and what you can do for me. Then write a one-page plan for my top goal as plan.md in this folder.

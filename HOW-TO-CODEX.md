@@ -6,7 +6,7 @@ Official page: https://learn.chatgpt.com/docs/app (OpenAI's own ChatGPT docs)
 
 ## Step 1: Download the app
 
-Go to the official page above. Download the ChatGPT desktop app for your computer (Mac, Windows or Linux) and install it like any other app.
+Go to the official page above. Download the ChatGPT desktop app from https://chatgpt.com/download (Mac, Windows or Linux) and install it like any other app.
 
 ## Step 2: Sign in
 
@@ -20,13 +20,13 @@ The docs say "open a folder", and don't mention dragging one in. Use the folder 
 
 ## Step 4: First run
 
-Paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files or run something, read what it wants and approve only if you understand it. Keep the approval prompts on. When it's done, open `USER.md` and see your own words in it.
+Say: **Set me up.** Your agent reads `AGENTS.md` and starts the interview itself. Answer its questions. When it asks to edit files or run something, read what it wants and approve only if you understand it. Keep the approval prompts on. When it's done, open `USER.md` and see your own words in it.
 
 The kit has a few small helper scripts. Your agent runs them, not you. If one needs Python and your computer doesn't have it, the agent will tell you in plain words and walk you through installing it.
 
 ## Step 5: Make it do something real
 
-Paste this:
+Say this:
 
 ```
 Look at the files in this folder and tell me, in 5 lines, what you know about me and what you can do for me. Then write a one-page plan for my top goal as plan.md in this folder.

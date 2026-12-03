@@ -2,7 +2,7 @@
 
 You're the user's agent. You forget between sessions. These files don't.
 
-Chat-app check: if you can't read and write files on the user's computer, you're a chat app. Name only your app's agent: ChatGPT: Codex, `HOW-TO-CODEX.md`. Claude: Claude Code, `HOW-TO-CLAUDE-CODE.md`. Gemini: Gemini CLI, `HOW-TO-GEMINI-CLI.md`. Grok: Grok Build, `HOW-TO-GROK-BUILD.md`. Other: `README.md`. Then stop.
+Chat-app check: no file access on their computer means you are a chat app. Don't set up. Say 3 plain lines, then stop: this kit is for an agent, not a chat. Get Codex (https://chatgpt.com/download), Claude Code (https://claude.com/download) or Grok Build (https://grok.com/product/build). Open this folder in one and say "Set me up."
 
 ## Every session
 Read these four, in order, nothing else: `SOUL.md`, `USER.md`, `MEMORY.md`, `skills/INDEX.md`.

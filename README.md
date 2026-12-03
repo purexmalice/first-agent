@@ -8,7 +8,7 @@ This kit is that folder. It runs on the AI plan you already pay for.
 
 ## The 5 steps
 
-You never type a command. You download an app, open a folder and paste a prompt. Your agent does the rest.
+You never type a command. You download an app, open a folder and say "Set me up." Your agent does the rest.
 
 1. **Download the app.** Use the one that matches your plan:
 
@@ -17,10 +17,10 @@ You never type a command. You download an app, open a folder and paste a prompt.
 | A ChatGPT plan (Free works, paid is smoother) | The ChatGPT desktop app, with Codex inside | `HOW-TO-CODEX.md` |
 | A paid Claude plan (Pro, Max, Ultra, Team or Enterprise) | The Claude desktop app, with the Code tab | `HOW-TO-CLAUDE-CODE.md` |
 
-Each guide links the official download page. Install it like any other app, then sign in.
+Each guide links the official download page. Grok Build is the third option: https://grok.com/product/build. Install it like any other app, then sign in.
 
 2. **Open the kit folder in it.** Unzip the kit and put the folder somewhere you'll find it (Documents is fine). In the app, choose to open a folder and pick the kit folder. Only that one folder, never your whole computer or your home folder. A folder isn't a lock, though. What your agent can reach depends on its permissions, so leave its approval prompts on and keep sensitive files out of reach.
-3. **Paste the setup prompt.** Open `SETUP-PROMPT.md`, copy the prompt, paste it. Your agent asks you up to 10 short questions, then fills in `SOUL.md`, `USER.md` and `MEMORY.md` for you.
+3. **Say "Set me up."** Your agent reads the kit and starts the interview itself. It asks you up to 10 short questions, then fills in `SOUL.md`, `USER.md` and `MEMORY.md` for you.
 4. **Give it a first real task.** Your guide has a small one. It takes a minute and shows you the agent is working on your files, not just talking.
 5. **See it remember you.** Close it. Tomorrow, open the same folder and ask: "What do you know about me?" It answers from its files.
 
@@ -36,7 +36,6 @@ These three have no download-and-click app that we've checked. Each guide is one
 
 | You have | Use | Guide |
 |---|---|---|
-| A Gemini API key (paid keys are the safe bet) | Gemini CLI | `HOW-TO-GEMINI-CLI.md` |
 | SuperGrok or X Premium Plus | Grok Build (beta) | `HOW-TO-GROK-BUILD.md` |
 | None of those, or you want free and open | Hermes Agent | `HOW-TO-HERMES.md` |
 
@@ -49,7 +48,7 @@ These three have no download-and-click app that we've checked. Each guide is one
 
 ## What's in the folder
 
-- `AGENTS.md`: the rules. One file, every agent. `CLAUDE.md` and `.gemini/settings.json` point the tools that need a nudge to it.
+- `AGENTS.md`: the rules. One file, every agent. `CLAUDE.md` points the tools that need a nudge to it.
 - `SOUL.md`, `USER.md`, `MEMORY.md`: the agent's memory of itself, you and your work.
 - `memory/`: daily notes.
 - `skills/`: `INDEX.md` plus the skills. Comes with `skill-trim`.

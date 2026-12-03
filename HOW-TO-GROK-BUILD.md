@@ -4,7 +4,7 @@ Grok Build is xAI's agent. It's in early beta and open to SuperGrok and X Premiu
 
 This one has no download-and-click app that we've checked. If the official page asks you to type commands, stop and use Codex (`HOW-TO-CODEX.md`) or Claude Code (`HOW-TO-CLAUDE-CODE.md`) instead.
 
-Official page: https://docs.grok.com/build/overview
+Official page: https://grok.com/product/build
 
 ## Step 1: Download it
 
@@ -20,13 +20,13 @@ Unzip the kit and open that one folder in Grok Build. It reads `AGENTS.md` in fo
 
 ## Step 4: First run
 
-Paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files or run something, read what it wants and approve only if you understand it. Keep the approval prompts on. When it's done, open `USER.md` and see your own words in it.
+Say: **Set me up.** Your agent reads `AGENTS.md` and starts the interview itself. Answer its questions. When it asks to edit files or run something, read what it wants and approve only if you understand it. Keep the approval prompts on. When it's done, open `USER.md` and see your own words in it.
 
 The kit has a few small helper scripts. Your agent runs them, not you. If one needs Python and your computer doesn't have it, the agent will tell you in plain words and walk you through it.
 
 ## Step 5: Make it do something real
 
-Paste this:
+Say this:
 
 ```
 Look at the files in this folder and tell me, in 5 lines, what you know about me and what you can do for me. Then write a one-page plan for my top goal as plan.md in this folder.
@@ -40,4 +40,4 @@ Close it. Open the same folder in it again and ask: "What do you know about me?"
 
 ## If something's off
 
-- Your plan doesn't show Grok Build yet: it's a beta, and access can change. Check https://docs.grok.com/build/overview.
+- Your plan doesn't show Grok Build yet: it's a beta, and access can change. Check https://grok.com/product/build.

@@ -1,17 +1,16 @@
-# Setup prompt
+# Setup
 
-Open your agent inside this one folder only, not your whole computer (your guide shows how), then paste everything in the box below.
+Your agent runs this itself. You open the kit folder in your agent and say "Set me up." You don't copy or paste anything.
 
-```
-First, a quick check. Can you read and write files in a folder on my computer? If you can't, you're a chat app (ChatGPT, Claude.ai, the Gemini app, the Grok app). Don't start setup and don't act like an agent. Say the line below for the app you're in, in plain words, then stop. Name no other agent.
+## For the agent
 
-- ChatGPT: "This kit is for an agent, not a chat window. Use Codex. It's inside the ChatGPT desktop app and comes with your ChatGPT plan. Open HOW-TO-CODEX.md in the kit folder, then paste this prompt again inside Codex."
-- Claude: "This kit is for an agent, not a chat window. Use Claude Code. It's the Code tab in the Claude desktop app. It needs a paid Claude plan (Pro, Max, Ultra, Team or Enterprise). Claude Free doesn't include it. On Free, open README.md in the kit folder to pick a free agent. Otherwise open HOW-TO-CLAUDE-CODE.md, then paste this prompt again inside Claude Code."
-- Gemini: "This kit is for an agent, not a chat window. Use Gemini CLI. It has no download-and-click app that we've checked. Open HOW-TO-GEMINI-CLI.md, then paste this prompt again inside Gemini CLI."
-- Grok: "This kit is for an agent, not a chat window. Use Grok Build. It has no download-and-click app that we've checked. Open HOW-TO-GROK-BUILD.md, then paste this prompt again inside Grok Build."
-- Any other app: "This kit is for an agent, not a chat window. Open README.md in the kit folder to pick one."
+If you can't read and write files in a folder on the person's computer, you're a chat app (ChatGPT, Claude.ai, the Gemini app, the Grok app or any other chat). Don't start setup and don't act like an agent. Say these three lines in plain words, then stop:
 
-If you can read and write files, carry on.
+> This kit is for an agent, not a chat window. Get Codex (inside the ChatGPT desktop app, https://chatgpt.com/download), Claude Code (the Code tab in the Claude desktop app, https://claude.com/download) or Grok Build (https://grok.com/product/build).
+> Open this kit folder in one of them and say: "Set me up."
+> It starts the setup and asks you for what it needs. Nothing to copy and paste.
+
+You can read and write files, so carry on.
 
 You're my agent. This folder is your memory. Read AGENTS.md and follow it.
 
@@ -38,7 +37,6 @@ Then:
 5. Show me a short summary and ask what to change.
 
 Never write passwords, keys or card numbers into any file.
-```
 
 ## After setup
 
