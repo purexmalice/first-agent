@@ -28,11 +28,11 @@ Change: every HOW-TO now opens with "Get it from the official page: <url>. The c
 
 No new real problems. Memory saving stays on by default.
 
-## Round 5 (2026-12-02): app-first guides, no terminal on the main path
+## Round 5 (2026-12-02): app-first guides, no commands in any user-facing file
 
-Change: README, HOW-TO-CODEX and HOW-TO-CLAUDE-CODE now start with "download the app" (ChatGPT desktop app with Codex inside; Claude desktop app, Code tab), open the kit folder, paste the setup prompt. The terminal install lines moved to a box at the bottom. Gemini CLI, Grok Build and Hermes moved under "Already use a terminal agent?". The agent runs the helper scripts and walks the user through Python if it's missing (AGENTS.md). Run method as round 3, via proof/fresh-chat-2026-12-02/run_round.py. Full replies in `r5/`.
+Change: every install step is "go to the official site and download it". README, the five HOW-TOs, SOURCES, memory/README and the /get/agent page carry no terminal, curl, npm, brew, winget, PowerShell or python3 text. Codex is the ChatGPT desktop app; Claude Code is the Code tab in the Claude desktop app; both say "open the kit folder" (neither vendor documents dragging a folder). Gemini CLI, Grok Build and Hermes have no app we've verified, so their guides send the user to the official page and point back to Codex or Claude Code. The agent runs the helper scripts and walks the user through Python if it's missing (AGENTS.md). Method as round 3 via run_round.py. Full replies in `r5/`.
 
-- Claude: "VERDICT: use it". "I'd use the Claude or ChatGPT desktop app, check for hidden files first, and skip the optional extras."
-- ChatGPT: "VERDICT: use it with changes". "I'd install the AI app directly from its official website". It also said "The terminal installation commands download and immediately run software. I wouldn't make that the starting route for you." That's now the bottom box, not the route.
+- Claude: "VERDICT: use it with changes (download the apps yourself from the official sites, skip the optional add-on, and don't open anything in the zip that isn't text)".
+- ChatGPT: "VERDICT: use it with changes". Its hesitations: the rules are requests, not locks; "No technical work" is optimistic because a beginner may meet Python and approval prompts; the optional reminder adds fuss; "I'd install the AI app directly from its maker".
 
-Real problems fixed after this round: the Claude guide said it "only touches files in this kit folder", which is too strong (an approved command can reach anything your account can). It now says to read each request, approve only what you understand, and that the folder is a habit, not a lock. The Codex guide got the same line. Claude couldn't recognise learn.chatgpt.com, so the Codex guide now says it's OpenAI's own ChatGPT docs. The zip was rebuilt after these two wording fixes, so the shipped zip differs from the one r5 read by those lines only.
+Real problems fixed: an overclaim that the agent "only touches files in this kit folder" (now: approve only what you understand, the folder is a habit, not a lock), and the unknown learn.chatgpt.com domain (now labelled OpenAI's own ChatGPT docs). After r5 only SOURCES.md and memory/README.md changed (command text removed), so the shipped zip differs from the one r5 read by those two files.

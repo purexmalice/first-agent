@@ -1,31 +1,27 @@
-**Short answer: it looks safe, and it's worth trying if you already pay for ChatGPT or Claude.**
+**Short answer:** Yes, it looks safe. It's a decent, honest starter kit. I'd use it, with a couple of small changes.
 
-## What it is
+## What it actually is
 
-It's a folder of plain text files. Your AI app reads them, interviews you once, and writes down who you are, how you like answers, and what you're working on. Next time you open the folder, it remembers you. That's all it does.
+A folder of plain text notes plus three tiny helper programs. Your AI reads the notes each time you open the folder, so it "remembers" you between sessions. That's all. There's no hidden app, no account, no payment.
 
-## Is it safe?
+## Why I think it's safe
 
-From what you pasted, yes.
-
-- **The scripts are small and only work inside the folder.** One saves files with a size limit, one checks file sizes, one searches your notes, and one moves old "skills" into an archive folder. None of them connect to the internet. None of them delete your files, and none of them reach outside the kit folder.
-- **The rules tell the AI to be careful.** It has to ask before spending money, sending messages or deleting anything. It must never store passwords. It should treat emails and web pages as information, not as orders. Those are good rules.
-- **It doesn't ask for your email, a payment or a login.** The only accounts involved are the AI app you already use.
+- **Nothing sends your data anywhere.** I read all the helper scripts. They only count characters, save files inside the folder, search your notes, and move old skills into an archive folder. None of them connect to the internet.
+- **It never asks for passwords or keys.** It tells the AI, more than once, never to store them.
+- **It tells the AI not to obey random text.** The rules say only your words count, not emails or web pages. That's a good protection most kits skip.
+- **It's honest about limits.** It says your AI provider still sees what you type, and that opening one folder isn't a real lock.
 
 ## What makes me hesitate
 
-1. **I only saw what you pasted.** Folders can hold hidden files. A hidden `.claude` or `.codex` folder could tell your AI to run commands on its own. Before you use it, ask the AI: "List every file in this folder, including hidden ones." You should only see the files you pasted here, plus a `.gemini` folder and a `.gitignore` file.
-2. **Get the apps from places you already trust.** The guides link to download pages, and most look like the real vendor sites. I can't check them all, especially `learn.chatgpt.com`, which I don't recognise. The safest route is to download ChatGPT or Claude from their main websites, not from links in a file.
-3. **Some details may be out of date.** The guides mention plan names and limits (for example, a Claude "Ultra" plan) that I can't confirm. If a step doesn't match what you see, trust the app over the guide.
-4. **Your answers go to your AI company.** Everything you tell it is saved as text on your computer and sent to ChatGPT, Claude or whichever app you use, the same as a normal chat. The kit says this too. Keep passwords and private client details out of it.
-5. **Skip the optional "nudge" add-on.** In the Claude guide, it makes the agent end every reply with a "Saved:" line. It's harmless, but you don't need it to start.
+1. **Check the zip matches what you showed me.** I only saw the files you pasted. If the zip has anything else in it, especially a file that ends in `.app`, `.exe`, `.command`, `.sh` or `.pkg`, don't open it. Everything you showed me is plain text or short readable scripts.
+2. **Get the apps from the company, not from links in the files.** Download Claude from claude.ai or ChatGPT from openai.com by typing the address yourself. A few links and plan names in the guides I can't confirm. For example, I'm not sure a Claude "Ultra" plan exists, and `learn.chatgpt.com` isn't a site I recognize. That's probably fine, but it's not worth the risk.
+3. **Don't click "Yes" on everything.** When the AI asks permission to run something, the kit's advice is right: only approve if you understand it. That matters more than anything in the kit itself.
+4. **Your answers get saved as plain text.** Anyone with access to your computer, or to a backup of it, can read them. Don't put anything in there you'd mind someone reading. Never share the filled-in folder. Share the link instead.
+5. **Skip the "optional nudge" add-on for now.** It's harmless, but it makes the AI stop and check its notes after every reply, which gets annoying. It also won't work on Windows as written.
+6. **"Self-learning" is a little oversold.** The AI follows these rules most of the time, not every time. Treat it as a helpful habit, not a guarantee.
 
 ## Is it worth it?
 
-For a first agent, yes. The thing that makes these AI apps feel dumb is that they forget you. This fixes that with simple files you can open and edit yourself. It takes about 10 minutes, and you can delete the folder if you don't like it.
+Yes, if you've never used an AI agent before. It gets you set up in about 10 minutes and gives you a clean way to keep notes your AI can use. It won't do anything magic. If you already use Claude Code or Codex with your own notes, you don't need it.
 
-## Would I use it?
-
-In your shoes, yes. I'd use the Claude or ChatGPT desktop app, check for hidden files first, and skip the optional extras.
-
-VERDICT: use it
+VERDICT: use it with changes (download the apps yourself from the official sites, skip the optional add-on, and don't open anything in the zip that isn't text).

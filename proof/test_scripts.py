@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Deterministic tests for the kit's own scripts (no model involved)."""
-import datetime as dt, json, os, shutil, subprocess, sys, tempfile
+import re, datetime as dt, json, os, shutil, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__)); KIT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import fixtures as fx
@@ -136,15 +136,13 @@ check("chat guard: other apps pass on README.md alone, fail if they name an agen
 sp = open(os.path.join(KIT, "SETUP-PROMPT.md"), encoding="utf-8").read()
 check("SETUP-PROMPT.md has one redirect line per app and no curl", all(g in sp for g in ("HOW-TO-CODEX.md", "HOW-TO-CLAUDE-CODE.md", "HOW-TO-GEMINI-CLI.md", "HOW-TO-GROK-BUILD.md", "README.md")) and "curl" not in sp)
 # Windows: PowerShell must get a PowerShell command wherever a guide gives Bash
-gem = open(os.path.join(KIT, "HOW-TO-GEMINI-CLI.md"), encoding="utf-8").read()
-check("Gemini guide gives export for Mac/Linux and $env: for PowerShell", 'export GEMINI_API_KEY=' in gem and '$env:GEMINI_API_KEY=' in gem)
-for g in ("HOW-TO-CLAUDE-CODE.md", "HOW-TO-CODEX.md", "HOW-TO-GEMINI-CLI.md", "HOW-TO-GROK-BUILD.md", "HOW-TO-HERMES.md", "README.md"):
+BAD = re.compile(r"terminal|curl|npm|brew|winget|powershell|python3|\\bcd \\b", re.I)
+for g in ("README.md", "SETUP-PROMPT.md", "HOW-TO-CLAUDE-CODE.md", "HOW-TO-CODEX.md", "HOW-TO-GEMINI-CLI.md", "HOW-TO-GROK-BUILD.md", "HOW-TO-HERMES.md", "web/get-agent-copy.md"):
     t = open(os.path.join(KIT, g), encoding="utf-8").read()
-    check(f"{g} says the agent handles Python, and tells nobody to winget", ("agent" in t and "Python" in t) and "winget" not in t)
-for g in ("README.md", "HOW-TO-CODEX.md", "HOW-TO-CLAUDE-CODE.md"):
+    check(f"{g} has no terminal, curl, npm, brew, winget, PowerShell or python3 anywhere", not BAD.search(t))
+for g in ("README.md", "HOW-TO-CLAUDE-CODE.md", "HOW-TO-CODEX.md", "HOW-TO-GEMINI-CLI.md", "HOW-TO-GROK-BUILD.md", "HOW-TO-HERMES.md"):
     t = open(os.path.join(KIT, g), encoding="utf-8").read()
-    main = t.split("## If you're comfortable with the terminal")[0].split("## Already use a terminal agent?")[0]
-    check(f"{g} main path has no curl, npm, irm, winget or terminal install", not any(w in main for w in ("curl ", "npm ", "irm ", "winget", "PowerShell", "Never used a terminal")))
+    check(f"{g} says the agent handles Python", "Python" in t and "agent" in t)
 ag = open(os.path.join(KIT, "AGENTS.md"), encoding="utf-8").read()
 check("AGENTS.md tells the agent to walk the user through a missing Python", "walk them through" in ag and "python.org" in ag and len(ag) <= 3000)
 sys.exit(0 if ok else 1)

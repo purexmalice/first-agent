@@ -12,8 +12,8 @@ A real agent that knows you, remembers what you tell it, and gets better each we
 
 ## Steps
 
-1. Pick your agent. Got ChatGPT? Use Codex. Got Claude? Use Claude Code. Both are apps you download. Guides for Gemini CLI, Grok Build and Hermes are in the kit too, for people who already use a terminal.
-2. Download the app. Straight from the official page. Each guide links it. No terminal, no commands.
+1. Pick your agent. Got ChatGPT? Use Codex. Got Claude? Use Claude Code. Both are apps you download. Guides for Gemini CLI, Grok Build and Hermes are in the kit too.
+2. Download the app. Go to the official site and download it. Each guide links it. You never type a command.
 3. Unzip the kit, then open the kit folder in the app. Just that one folder.
 4. Paste the setup prompt. Your agent runs everything else for you. It interviews you, then writes who you are, how you like answers, and what you're working on.
 5. Give it a real task. Tomorrow, start a new session and ask what it remembers.
@@ -25,9 +25,9 @@ A real agent that knows you, remembers what you tell it, and gets better each we
 
 ## Guides included, still being tested
 
-- Gemini CLI (Google API key, runs in a terminal)
-- Grok Build (SuperGrok, beta, runs in a terminal)
-- Hermes Agent (any model, free, runs in a terminal)
+- Gemini CLI (Google API key)
+- Grok Build (SuperGrok, beta)
+- Hermes Agent (any model, free)
 
 We'll move them up to "Tested on" once they pass the same checks.
 

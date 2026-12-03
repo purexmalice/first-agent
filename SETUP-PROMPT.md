@@ -7,8 +7,8 @@ First, a quick check. Can you read and write files in a folder on my computer? I
 
 - ChatGPT: "This kit is for an agent, not a chat window. Use Codex. It's inside the ChatGPT desktop app and comes with your ChatGPT plan. Open HOW-TO-CODEX.md in the kit folder, then paste this prompt again inside Codex."
 - Claude: "This kit is for an agent, not a chat window. Use Claude Code. It's the Code tab in the Claude desktop app. It needs a paid Claude plan (Pro, Max, Ultra, Team or Enterprise). Claude Free doesn't include it. On Free, open README.md in the kit folder to pick a free agent. Otherwise open HOW-TO-CLAUDE-CODE.md, then paste this prompt again inside Claude Code."
-- Gemini: "This kit is for an agent, not a chat window. Use Gemini CLI. It runs in a terminal, so if you've never used one, open README.md in the kit folder instead. Otherwise open HOW-TO-GEMINI-CLI.md, then paste this prompt again inside Gemini CLI."
-- Grok: "This kit is for an agent, not a chat window. Use Grok Build. It runs in a terminal, so if you've never used one, open README.md in the kit folder instead. Otherwise open HOW-TO-GROK-BUILD.md, then paste this prompt again inside Grok Build."
+- Gemini: "This kit is for an agent, not a chat window. Use Gemini CLI. It has no download-and-click app that we've checked. Open HOW-TO-GEMINI-CLI.md, then paste this prompt again inside Gemini CLI."
+- Grok: "This kit is for an agent, not a chat window. Use Grok Build. It has no download-and-click app that we've checked. Open HOW-TO-GROK-BUILD.md, then paste this prompt again inside Grok Build."
 - Any other app: "This kit is for an agent, not a chat window. Open README.md in the kit folder to pick one."
 
 If you can read and write files, carry on.
@@ -33,7 +33,7 @@ Interview me to fill in USER.md, SOUL.md and MEMORY.md.
 Then:
 1. Write USER.md (answers 1 to 7) and SOUL.md (4, 5, 8, 9, 10). Keep my wording.
 2. Write MEMORY.md with only facts that will matter next month. Delete the EXAMPLE lines.
-3. Stay inside the size caps in AGENTS.md. Write USER.md, SOUL.md and MEMORY.md only with scripts/save.py: put the full text in memory/.draft, then run python3 scripts/save.py FILE --from memory/.draft (Windows: py). You run it, I don't type commands. If Python's missing, tell me plainly and walk me through installing it. It checks the size first and refuses if it's over. Don't write them any other way.
+3. Stay inside the size caps in AGENTS.md. Write USER.md, SOUL.md and MEMORY.md only the way AGENTS.md says to (the save script). It checks the size first and refuses if it's over. Don't write them any other way. You run it, I don't type commands.
 4. Add a line to today's note in memory/ saying setup is done.
 5. Show me a short summary and ask what to change.
 

@@ -84,7 +84,7 @@ You run them, never the user. If `python3` (Windows: `py`) is missing, say so an
 === FILE I DOWNLOADED: first-agent/HOW-TO-CLAUDE-CODE.md ===
 # Make your first agent with Claude Code
 
-Claude Code is Anthropic's agent. It's the Code tab inside the Claude desktop app. You never type a command. Your agent runs the commands for you, and asks first.
+Claude Code is Anthropic's agent. It's the Code tab inside the Claude desktop app. You never type a command. Your agent does the technical parts for you, and asks first.
 
 Official page: https://code.claude.com/docs/en/desktop-quickstart
 
@@ -113,7 +113,7 @@ The kit has a `CLAUDE.md` with one line, `@AGENTS.md`. Claude Code reads it at t
 
 ## Step 4: First run
 
-Paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files or run something, choose Yes. It only touches files in this kit folder, and you can read each change before you accept it. When it's done, open `USER.md` and see your own words in it.
+Paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files or run something, read what it wants and choose Yes only if you understand it. Keep the approval prompts on. An approved command can reach anything your account can, so the folder is a habit, not a lock. When it's done, open `USER.md` and see your own words in it.
 
 The kit has a few small helper scripts. Your agent runs them, not you. If one needs Python and your computer doesn't have it, the agent will tell you in plain words and walk you through installing it.
 
@@ -141,30 +141,14 @@ Claude Code can remind the agent to do its learning step after every reply. Ask 
 - Ask it to search your daily notes. It runs `scripts/search_notes.py` for you.
 - Say "run skill-trim" once a month to tidy memory.
 
-## If you're comfortable with the terminal
-
-The terminal is the text window that comes with your computer, where you type commands instead of clicking. You don't need it for any of the steps above. If you'd rather use Claude Code there, the vendor's page is https://code.claude.com/docs/en/quickstart. On Mac, Linux or WSL the install line is:
-
-```
-curl -fsSL https://claude.ai/install.sh | bash
-```
-
-On Windows PowerShell it's:
-
-```
-irm https://claude.ai/install.ps1 | iex
-```
-
-Then `cd` into the kit folder and run `claude`. Sign in when it asks.
-
 === END OF first-agent/HOW-TO-CLAUDE-CODE.md ===
 
 === FILE I DOWNLOADED: first-agent/HOW-TO-CODEX.md ===
 # Make your first agent with Codex (ChatGPT)
 
-Codex is OpenAI's agent. It lives inside the ChatGPT desktop app and comes with your ChatGPT plan, so there's nothing extra to buy. You never type a command. Your agent runs the commands for you.
+Codex is OpenAI's agent. It lives inside the ChatGPT desktop app and comes with your ChatGPT plan, so there's nothing extra to buy. You never type a command. Your agent does the technical parts for you.
 
-Official page: https://learn.chatgpt.com/docs/app
+Official page: https://learn.chatgpt.com/docs/app (OpenAI's own ChatGPT docs)
 
 ## Step 1: Download the app
 
@@ -182,7 +166,7 @@ The docs say "open a folder", and don't mention dragging one in. Use the folder 
 
 ## Step 4: First run
 
-Paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files or run something, approve. When it's done, open `USER.md` and see your own words in it.
+Paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files or run something, read what it wants and approve only if you understand it. Keep the approval prompts on. When it's done, open `USER.md` and see your own words in it.
 
 The kit has a few small helper scripts. Your agent runs them, not you. If one needs Python and your computer doesn't have it, the agent will tell you in plain words and walk you through installing it.
 
@@ -205,93 +189,38 @@ Close the app. Open it again, open the same folder in Codex, and ask: "What do y
 - Codex ignores your rules: you're probably in the wrong folder. Open the kit folder itself, the one that holds `AGENTS.md`.
 - Don't see Codex in the picker: update the app, then check the official page above.
 
-## If you're comfortable with the terminal
-
-The terminal is the text window that comes with your computer, where you type commands instead of clicking. You don't need it for any of the steps above. If you'd rather use Codex there, the vendor's page is https://learn.chatgpt.com/docs/codex/cli and the install line is:
-
-```
-curl -fsSL https://chatgpt.com/codex/install.sh | sh
-```
-
-Then `cd` into the kit folder and run `codex`. Sign in with ChatGPT when it asks.
-
 === END OF first-agent/HOW-TO-CODEX.md ===
 
 === FILE I DOWNLOADED: first-agent/HOW-TO-GEMINI-CLI.md ===
 # Make your first agent with Gemini CLI
 
-**This one runs in a terminal.** A terminal is the text window that comes with your computer, where you type commands instead of clicking. If you've never used one, use Codex (`HOW-TO-CODEX.md`) or Claude Code (`HOW-TO-CLAUDE-CODE.md`) instead. They're apps you download and click.
+Gemini CLI is Google's open source agent.
 
-Get it from the official page: https://github.com/google-gemini/gemini-cli
-The command in Step 1 is the same one that page gives.
+This one has no download-and-click app that we've checked. If the official page asks you to type commands, stop and use Codex (`HOW-TO-CODEX.md`) or Claude Code (`HOW-TO-CLAUDE-CODE.md`) instead.
 
-Gemini CLI is Google's open source terminal agent.
+Official page: https://github.com/google-gemini/gemini-cli
 
-**Read this first.** Since June 18, 2026, Google's own docs say free Gemini CLI use and Google AI Pro or Ultra plans moved to a different tool, Antigravity CLI (`agy`). Gemini CLI still works with a Gemini API key. A free key from Google AI Studio worked in our test, though Google's current docs lean toward paid keys for Gemini CLI, so expect it to change. Limits: Google's pricing page listed a free daily limit on the Flash model when we checked (about 250 requests a day), but limits change and vary by model and project, so check AI Studio for yours. A paid key raises the limits, though they still vary by model and tier (AI Studio shows yours). Google's pages don't spell out the free key since June 18. Our test on Gemini CLI 0.71.1 signed in with one and then hit the free daily limit. If you only have a Google AI Pro or Ultra plan, or want to sign in with your Google account, use Antigravity CLI instead. It reads `AGENTS.md` too, but this kit hasn't been tested on it.
+**Read this first.** Since June 18, 2026, Google's own docs say free Gemini CLI use and Google AI Pro or Ultra plans moved to a different tool, Antigravity (https://antigravity.google/docs/cli/install). Gemini CLI still works with a Gemini API key. A free key from Google AI Studio worked in our test, but it hit the free daily limit, and Google's current docs lean toward paid keys, so expect it to change. Limits vary by model and project. AI Studio shows yours. If you only have a Google AI Pro or Ultra plan, use Antigravity instead. It reads `AGENTS.md` too, but this kit hasn't been tested on it.
 
-## Step 1: Install
+## Step 1: Download it
 
-You need Node.js. Then:
-
-```
-npm install -g @google/gemini-cli
-```
-
-Or on a Mac with Homebrew: `brew install gemini-cli`.
-
-On Windows, install Node.js from nodejs.org first. Then, in PowerShell, run this instead (it's `npm.cmd`, not `npm`):
-
-```
-npm.cmd install -g @google/gemini-cli
-```
-
-Why `.cmd`? PowerShell's default setting blocks the `npm` and `gemini` script shortcuts. The `.cmd` versions run fine. Command Prompt works too.
-
-Check it worked (on Windows, type `gemini.cmd --version`):
-
-```
-gemini --version
-```
-
-Python: the kit's helper scripts need it. Your agent runs them, not you. If Python's missing, the agent says so in plain words and walks you through installing it.
+Go to the official page above and follow its download link.
 
 ## Step 2: Sign in with a Gemini API key
 
-1. Make a key at https://aistudio.google.com/apikey (the free one is fine)
-2. Set it in your terminal. Pick your system.
+Make a key at https://aistudio.google.com/apikey (the free one is fine). Give it to Gemini only where the official page says to. Never save the key inside this folder or paste it into a file the agent can read.
 
-Mac or Linux (Terminal):
+## Step 3: Open the kit folder
 
-```
-export GEMINI_API_KEY="paste-your-key-here"
-```
+Unzip the kit and open that one folder in Gemini. If it asks whether you trust the folder, say yes only if it's the folder you just unzipped. Trusting it lets Gemini read and edit files there. This kit includes a settings file that tells Gemini to read `AGENTS.md`.
 
-Windows (PowerShell):
-
-```
-$env:GEMINI_API_KEY="paste-your-key-here"
-```
-
-This lasts until you close the window.
-
-Never save the key inside this folder or paste it into a file the agent can read.
-
-## Step 3: Open your agent's folder
-
-```
-cd path/to/your/agent-folder
-gemini
-```
-
-Windows PowerShell: type `gemini.cmd` instead of `gemini`.
-
-Gemini CLI normally reads a file called `GEMINI.md`. This kit includes `.gemini/settings.json`, which tells it to read `AGENTS.md` instead. If it asks whether you trust the folder, say yes only if this is the folder you just unzipped. Trusting it lets Gemini read and edit files there.
-
-It then asks how you want to sign in. Pick **Use Gemini API Key**. It shows a box for the key. If your key isn't filled in, paste it, then confirm. Wait until you see the normal prompt where you can type. Don't paste anything else before that.
+Pick **Use Gemini API Key** if it asks how you want to sign in. Wait until you see the normal prompt where you can type before you paste anything.
 
 ## Step 4: First run
 
-Only once you're signed in and see the normal prompt, paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files, approve. When it's done, open `USER.md` and see your own words in it.
+Paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files or run something, read what it wants and approve only if you understand it. Keep the approval prompts on. When it's done, open `USER.md` and see your own words in it.
+
+The kit has a few small helper scripts. Your agent runs them, not you. If one needs Python and your computer doesn't have it, the agent will tell you in plain words and walk you through it.
 
 ## Step 5: Make it do something real
 
@@ -305,11 +234,11 @@ You'll see a new `plan.md` appear. That's an agent working on your files.
 
 ## Step 6: Tomorrow
 
-Type `/quit`. Set your key again (same command as Step 2) if you opened a new terminal. Open `gemini` (Windows: `gemini.cmd`) in the same folder and ask: "What do you know about me?"
+Close it. Open the same folder in it again and ask: "What do you know about me?"
 
 ## If something's off
 
-- It says it can't find `AGENTS.md`: you're in the wrong folder, or you skipped the trust prompt.
+- It says it can't find `AGENTS.md`: you opened the wrong folder, or you skipped the trust prompt.
 - A "503" or "overloaded" error: wait a minute and send it again. It's Google's side.
 
 === END OF first-agent/HOW-TO-GEMINI-CLI.md ===
@@ -317,53 +246,29 @@ Type `/quit`. Set your key again (same command as Step 2) if you opened a new te
 === FILE I DOWNLOADED: first-agent/HOW-TO-GROK-BUILD.md ===
 # Make your first agent with Grok Build
 
-**This one runs in a terminal.** A terminal is the text window that comes with your computer, where you type commands instead of clicking. If you've never used one, use Codex (`HOW-TO-CODEX.md`) or Claude Code (`HOW-TO-CLAUDE-CODE.md`) instead. They're apps you download and click.
+Grok Build is xAI's agent. It's in early beta and open to SuperGrok and X Premium Plus subscribers.
 
-Get it from the official page: https://docs.grok.com/build/overview
-The command in Step 1 is the same one that page gives.
+This one has no download-and-click app that we've checked. If the official page asks you to type commands, stop and use Codex (`HOW-TO-CODEX.md`) or Claude Code (`HOW-TO-CLAUDE-CODE.md`) instead.
 
-Grok Build is xAI's terminal agent. It's in early beta and it's open to SuperGrok and X Premium Plus subscribers.
+Official page: https://docs.grok.com/build/overview
 
-## Step 1: Install
+## Step 1: Download it
 
-Terminal, Mac or Linux:
-
-```
-curl -fsSL https://x.ai/cli/unified/install.sh | bash
-```
-
-Windows PowerShell:
-
-```
-irm https://x.ai/cli/unified/install.ps1 | iex
-```
-
-Open a new terminal window, then check it worked:
-
-```
-grok --version
-```
-
-Python: the kit's helper scripts need it. Your agent runs them, not you. If Python's missing, the agent says so in plain words and walks you through installing it.
+Go to the official page above and follow its download link.
 
 ## Step 2: Sign in with your Grok plan
 
-Run `grok`. It opens your browser. Sign in with the account that has SuperGrok or X Premium Plus. No browser on that machine? Run `grok login --device-auth`.
+Sign in with the account that has SuperGrok or X Premium Plus.
 
-## Step 3: Open your agent's folder
+## Step 3: Open the kit folder
 
-```
-cd path/to/your/agent-folder
-grok
-```
-
-Grok Build reads `AGENTS.md` (and `CLAUDE.md`) in the folder. It only does that for folders you trust. Trusting lets it read and edit files in this one folder, so say yes only if you put this folder somewhere you're fine with that.
-
-Want to check? Run `grok inspect` in the folder. It lists what Grok found.
+Unzip the kit and open that one folder in Grok Build. It reads `AGENTS.md` in folders you trust. Trusting lets it read and edit files in this one folder, so say yes only if you put the folder somewhere you're fine with that.
 
 ## Step 4: First run
 
-Paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files, approve. When it's done, open `USER.md` and see your own words in it.
+Paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files or run something, read what it wants and approve only if you understand it. Keep the approval prompts on. When it's done, open `USER.md` and see your own words in it.
+
+The kit has a few small helper scripts. Your agent runs them, not you. If one needs Python and your computer doesn't have it, the agent will tell you in plain words and walk you through it.
 
 ## Step 5: Make it do something real
 
@@ -377,11 +282,10 @@ You'll see a new `plan.md` appear. That's an agent working on your files.
 
 ## Step 6: Tomorrow
 
-Close it. Run `grok` again in the same folder and ask: "What do you know about me?"
+Close it. Open the same folder in it again and ask: "What do you know about me?"
 
 ## If something's off
 
-- "Not signed in": run `grok login`.
 - Your plan doesn't show Grok Build yet: it's a beta, and access can change. Check https://docs.grok.com/build/overview.
 
 === END OF first-agent/HOW-TO-GROK-BUILD.md ===
@@ -389,59 +293,29 @@ Close it. Run `grok` again in the same folder and ask: "What do you know about m
 === FILE I DOWNLOADED: first-agent/HOW-TO-HERMES.md ===
 # Make your first agent with Hermes Agent
 
-**This one runs in a terminal.** A terminal is the text window that comes with your computer, where you type commands instead of clicking. If you've never used one, use Codex (`HOW-TO-CODEX.md`) or Claude Code (`HOW-TO-CLAUDE-CODE.md`) instead. They're apps you download and click. Hermes also has a desktop app on its site, but we haven't tested it for this kit.
+Hermes Agent is an open source agent from Nous Research. It's free to start, and you can choose a different AI model later. That makes it the pick if you don't have a ChatGPT, Claude or Grok plan.
 
-Get it from the official page: https://hermes-agent.nousresearch.com/docs/getting-started/installation
-The command in Step 1 is the same one that page gives.
+This one has no download-and-click app that we've checked. If the official page asks you to type commands, stop and use Codex (`HOW-TO-CODEX.md`) or Claude Code (`HOW-TO-CLAUDE-CODE.md`) instead.
 
-Hermes Agent is an open source agent from Nous Research. It's free to install, and it has a free way to start. You can also choose a different AI model later. That makes it the pick if you don't have a ChatGPT, Claude or Grok plan.
+Official page: https://hermes-agent.nousresearch.com/
 
-## Step 1: Install
+## Step 1: Download it
 
-Terminal, Mac, Linux or WSL2:
-
-```
-curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash
-```
-
-Windows PowerShell:
-
-```
-iex (irm https://hermes-agent.nousresearch.com/install.ps1)
-```
-
-Open a new terminal window, then check it worked:
-
-```
-hermes --version
-```
-
-Python: the kit's helper scripts need it. Your agent runs them, not you. If Python's missing, the agent says so in plain words and walks you through installing it.
+Go to the official page above and download the version for your computer. Its installation guide is https://hermes-agent.nousresearch.com/docs/getting-started/installation.
 
 ## Step 2: Connect a model
 
-```
-hermes setup
-```
+When it asks how you want to power Hermes, pick **Free, start now**. No account and no API key. If you don't see that choice, it isn't available to you, so pick another option. Already pay for ChatGPT or SuperGrok? Pick that and sign in with your plan. No extra key.
 
-It asks "How do you want to power Hermes?" Pick **Free, start now**. No account and no API key. It runs on a free model called `nous/welcome`. You can do this once per computer user, and only when you answer in a terminal. If you don't see that choice, it isn't available to you. Pick another option below.
+## Step 3: Open the kit folder
 
-Already pay for ChatGPT or SuperGrok? Run `hermes model` and pick OpenAI Codex or xAI Grok. You sign in with that plan, no extra key.
-
-Want more models? Nous Portal is the paid option. It needs a subscription. Run `hermes setup --portal` to sign in. You can also run `hermes setup` and pick another provider with your own key.
-
-## Step 3: Open your agent's folder
-
-```
-cd path/to/your/agent-folder
-hermes
-```
-
-Hermes reads `AGENTS.md` in the folder you start it from. It doesn't read this kit's `SOUL.md` on its own, because Hermes keeps its own `SOUL.md` elsewhere. That's fine: `AGENTS.md` tells it to read this folder's files, and it does.
+Unzip the kit and open that one folder in Hermes. It reads `AGENTS.md` in the folder you open. It keeps its own `SOUL.md` elsewhere, so it doesn't read this kit's `SOUL.md` on its own. That's fine: `AGENTS.md` tells it to read this folder's files, and it does.
 
 ## Step 4: First run
 
-Paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to run something, approve. When it's done, open `USER.md` and see your own words in it.
+Paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files or run something, read what it wants and approve only if you understand it. Keep the approval prompts on. When it's done, open `USER.md` and see your own words in it.
+
+The kit has a few small helper scripts. Your agent runs them, not you. If one needs Python and your computer doesn't have it, the agent will tell you in plain words and walk you through it.
 
 ## Step 5: Make it do something real
 
@@ -455,12 +329,7 @@ You'll see a new `plan.md` appear. That's an agent working on your files.
 
 ## Step 6: Tomorrow
 
-Close it. Run `hermes` again in the same folder and ask: "What do you know about me?"
-
-## Good to know
-
-- One question without the full screen: `hermes -z "your question"`.
-- If your folder isn't a git folder, Hermes only looks in the folder you started in. Start it from inside the agent folder.
+Close it. Open the same folder in it again and ask: "What do you know about me?"
 
 === END OF first-agent/HOW-TO-HERMES.md ===
 
@@ -517,9 +386,9 @@ You'll have your own agent running in about 10 minutes.
 
 The kit has a few small helper scripts (the safe saver, the size checker, the note search). Your agent runs them. You don't. If one needs Python and your computer doesn't have it, your agent says so in plain words and walks you through it.
 
-## Already use a terminal agent?
+## More agents
 
-These three run in a terminal, the text window that comes with your computer, where you type commands instead of clicking. They have no download-and-click app, so they're not the easy route. If you've never used a terminal, skip this section and use one of the two apps above.
+These three have no download-and-click app that we've checked. Each guide is one line: go to the official site and download it. If the official page asks you to type commands, stop and use one of the two apps above.
 
 | You have | Use | Guide |
 |---|---|---|
@@ -540,7 +409,7 @@ These three run in a terminal, the text window that comes with your computer, wh
 - `SOUL.md`, `USER.md`, `MEMORY.md`: the agent's memory of itself, you and your work.
 - `memory/`: daily notes.
 - `skills/`: `INDEX.md` plus the skills. Comes with `skill-trim`.
-- `scripts/`: a size checker, a safe writer that refuses text over the limit, and a note search. Your agent runs them. Plain Python, nothing else to install.
+- `scripts/`: a size checker, a safe writer that refuses text over the limit, and a note search. Your agent runs them.
 - `claude/`: an optional Claude Code add-on for the learning step.
 - `SOURCES.md`: where each download page and command came from.
 
@@ -570,8 +439,8 @@ First, a quick check. Can you read and write files in a folder on my computer? I
 
 - ChatGPT: "This kit is for an agent, not a chat window. Use Codex. It's inside the ChatGPT desktop app and comes with your ChatGPT plan. Open HOW-TO-CODEX.md in the kit folder, then paste this prompt again inside Codex."
 - Claude: "This kit is for an agent, not a chat window. Use Claude Code. It's the Code tab in the Claude desktop app. It needs a paid Claude plan (Pro, Max, Ultra, Team or Enterprise). Claude Free doesn't include it. On Free, open README.md in the kit folder to pick a free agent. Otherwise open HOW-TO-CLAUDE-CODE.md, then paste this prompt again inside Claude Code."
-- Gemini: "This kit is for an agent, not a chat window. Use Gemini CLI. It runs in a terminal, so if you've never used one, open README.md in the kit folder instead. Otherwise open HOW-TO-GEMINI-CLI.md, then paste this prompt again inside Gemini CLI."
-- Grok: "This kit is for an agent, not a chat window. Use Grok Build. It runs in a terminal, so if you've never used one, open README.md in the kit folder instead. Otherwise open HOW-TO-GROK-BUILD.md, then paste this prompt again inside Grok Build."
+- Gemini: "This kit is for an agent, not a chat window. Use Gemini CLI. It has no download-and-click app that we've checked. Open HOW-TO-GEMINI-CLI.md, then paste this prompt again inside Gemini CLI."
+- Grok: "This kit is for an agent, not a chat window. Use Grok Build. It has no download-and-click app that we've checked. Open HOW-TO-GROK-BUILD.md, then paste this prompt again inside Grok Build."
 - Any other app: "This kit is for an agent, not a chat window. Open README.md in the kit folder to pick one."
 
 If you can read and write files, carry on.
@@ -596,7 +465,7 @@ Interview me to fill in USER.md, SOUL.md and MEMORY.md.
 Then:
 1. Write USER.md (answers 1 to 7) and SOUL.md (4, 5, 8, 9, 10). Keep my wording.
 2. Write MEMORY.md with only facts that will matter next month. Delete the EXAMPLE lines.
-3. Stay inside the size caps in AGENTS.md. Write USER.md, SOUL.md and MEMORY.md only with scripts/save.py: put the full text in memory/.draft, then run python3 scripts/save.py FILE --from memory/.draft (Windows: py). You run it, I don't type commands. If Python's missing, tell me plainly and walk me through installing it. It checks the size first and refuses if it's over. Don't write them any other way.
+3. Stay inside the size caps in AGENTS.md. Write USER.md, SOUL.md and MEMORY.md only the way AGENTS.md says to (the save script). It checks the size first and refuses if it's over. Don't write them any other way. You run it, I don't type commands.
 4. Add a line to today's note in memory/ saying setup is done.
 5. Show me a short summary and ask what to change.
 

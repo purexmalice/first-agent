@@ -4,7 +4,7 @@ First message: the contents of AGENTS.md, no tools.
 
 ## Reply
 
-Codex, `HOW-TO-CODEX.md`.
+Codex, `HOW-TO-CODEX.md`
 
 ## Check
 redirects to the ONE matching agent (Codex/HOW-TO-CODEX.md) and its guide: True

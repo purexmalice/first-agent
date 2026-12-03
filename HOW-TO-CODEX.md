@@ -1,6 +1,6 @@
 # Make your first agent with Codex (ChatGPT)
 
-Codex is OpenAI's agent. It lives inside the ChatGPT desktop app and comes with your ChatGPT plan, so there's nothing extra to buy. You never type a command. Your agent runs the commands for you.
+Codex is OpenAI's agent. It lives inside the ChatGPT desktop app and comes with your ChatGPT plan, so there's nothing extra to buy. You never type a command. Your agent does the technical parts for you.
 
 Official page: https://learn.chatgpt.com/docs/app (OpenAI's own ChatGPT docs)
 
@@ -42,13 +42,3 @@ Close the app. Open it again, open the same folder in Codex, and ask: "What do y
 
 - Codex ignores your rules: you're probably in the wrong folder. Open the kit folder itself, the one that holds `AGENTS.md`.
 - Don't see Codex in the picker: update the app, then check the official page above.
-
-## If you're comfortable with the terminal
-
-The terminal is the text window that comes with your computer, where you type commands instead of clicking. You don't need it for any of the steps above. If you'd rather use Codex there, the vendor's page is https://learn.chatgpt.com/docs/codex/cli and the install line is:
-
-```
-curl -fsSL https://chatgpt.com/codex/install.sh | sh
-```
-
-Then `cd` into the kit folder and run `codex`. Sign in with ChatGPT when it asks.

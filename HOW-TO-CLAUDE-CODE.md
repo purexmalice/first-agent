@@ -1,6 +1,6 @@
 # Make your first agent with Claude Code
 
-Claude Code is Anthropic's agent. It's the Code tab inside the Claude desktop app. You never type a command. Your agent runs the commands for you, and asks first.
+Claude Code is Anthropic's agent. It's the Code tab inside the Claude desktop app. You never type a command. Your agent does the technical parts for you, and asks first.
 
 Official page: https://code.claude.com/docs/en/desktop-quickstart
 
@@ -56,19 +56,3 @@ Claude Code can remind the agent to do its learning step after every reply. Ask 
 - Ask your agent to run the size checker (`scripts/budget.py`) to see how full each file is.
 - Ask it to search your daily notes. It runs `scripts/search_notes.py` for you.
 - Say "run skill-trim" once a month to tidy memory.
-
-## If you're comfortable with the terminal
-
-The terminal is the text window that comes with your computer, where you type commands instead of clicking. You don't need it for any of the steps above. If you'd rather use Claude Code there, the vendor's page is https://code.claude.com/docs/en/quickstart. On Mac, Linux or WSL the install line is:
-
-```
-curl -fsSL https://claude.ai/install.sh | bash
-```
-
-On Windows PowerShell it's:
-
-```
-irm https://claude.ai/install.ps1 | iex
-```
-
-Then `cd` into the kit folder and run `claude`. Sign in when it asks.

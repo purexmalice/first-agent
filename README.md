@@ -30,9 +30,9 @@ You'll have your own agent running in about 10 minutes.
 
 The kit has a few small helper scripts (the safe saver, the size checker, the note search). Your agent runs them. You don't. If one needs Python and your computer doesn't have it, your agent says so in plain words and walks you through it.
 
-## Already use a terminal agent?
+## More agents
 
-These three run in a terminal, the text window that comes with your computer, where you type commands instead of clicking. They have no download-and-click app, so they're not the easy route. If you've never used a terminal, skip this section and use one of the two apps above.
+These three have no download-and-click app that we've checked. Each guide is one line: go to the official site and download it. If the official page asks you to type commands, stop and use one of the two apps above.
 
 | You have | Use | Guide |
 |---|---|---|
@@ -53,7 +53,7 @@ These three run in a terminal, the text window that comes with your computer, wh
 - `SOUL.md`, `USER.md`, `MEMORY.md`: the agent's memory of itself, you and your work.
 - `memory/`: daily notes.
 - `skills/`: `INDEX.md` plus the skills. Comes with `skill-trim`.
-- `scripts/`: a size checker, a safe writer that refuses text over the limit, and a note search. Your agent runs them. Plain Python, nothing else to install.
+- `scripts/`: a size checker, a safe writer that refuses text over the limit, and a note search. Your agent runs them.
 - `claude/`: an optional Claude Code add-on for the learning step.
 - `SOURCES.md`: where each download page and command came from.
 

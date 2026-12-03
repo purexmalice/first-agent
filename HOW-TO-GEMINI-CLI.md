@@ -1,77 +1,32 @@
 # Make your first agent with Gemini CLI
 
-**This one runs in a terminal.** A terminal is the text window that comes with your computer, where you type commands instead of clicking. If you've never used one, use Codex (`HOW-TO-CODEX.md`) or Claude Code (`HOW-TO-CLAUDE-CODE.md`) instead. They're apps you download and click.
+Gemini CLI is Google's open source agent.
 
-Get it from the official page: https://github.com/google-gemini/gemini-cli
-The command in Step 1 is the same one that page gives.
+This one has no download-and-click app that we've checked. If the official page asks you to type commands, stop and use Codex (`HOW-TO-CODEX.md`) or Claude Code (`HOW-TO-CLAUDE-CODE.md`) instead.
 
-Gemini CLI is Google's open source terminal agent.
+Official page: https://github.com/google-gemini/gemini-cli
 
-**Read this first.** Since June 18, 2026, Google's own docs say free Gemini CLI use and Google AI Pro or Ultra plans moved to a different tool, Antigravity CLI (`agy`). Gemini CLI still works with a Gemini API key. A free key from Google AI Studio worked in our test, though Google's current docs lean toward paid keys for Gemini CLI, so expect it to change. Limits: Google's pricing page listed a free daily limit on the Flash model when we checked (about 250 requests a day), but limits change and vary by model and project, so check AI Studio for yours. A paid key raises the limits, though they still vary by model and tier (AI Studio shows yours). Google's pages don't spell out the free key since June 18. Our test on Gemini CLI 0.71.1 signed in with one and then hit the free daily limit. If you only have a Google AI Pro or Ultra plan, or want to sign in with your Google account, use Antigravity CLI instead. It reads `AGENTS.md` too, but this kit hasn't been tested on it.
+**Read this first.** Since June 18, 2026, Google's own docs say free Gemini CLI use and Google AI Pro or Ultra plans moved to a different tool, Antigravity (https://antigravity.google/docs/cli/install). Gemini CLI still works with a Gemini API key. A free key from Google AI Studio worked in our test, but it hit the free daily limit, and Google's current docs lean toward paid keys, so expect it to change. Limits vary by model and project. AI Studio shows yours. If you only have a Google AI Pro or Ultra plan, use Antigravity instead. It reads `AGENTS.md` too, but this kit hasn't been tested on it.
 
-## Step 1: Install
+## Step 1: Download it
 
-You need Node.js. Then:
-
-```
-npm install -g @google/gemini-cli
-```
-
-Or on a Mac with Homebrew: `brew install gemini-cli`.
-
-On Windows, install Node.js from nodejs.org first. Then, in PowerShell, run this instead (it's `npm.cmd`, not `npm`):
-
-```
-npm.cmd install -g @google/gemini-cli
-```
-
-Why `.cmd`? PowerShell's default setting blocks the `npm` and `gemini` script shortcuts. The `.cmd` versions run fine. Command Prompt works too.
-
-Check it worked (on Windows, type `gemini.cmd --version`):
-
-```
-gemini --version
-```
-
-Python: the kit's helper scripts need it. Your agent runs them, not you. If Python's missing, the agent says so in plain words and walks you through installing it.
+Go to the official page above and follow its download link.
 
 ## Step 2: Sign in with a Gemini API key
 
-1. Make a key at https://aistudio.google.com/apikey (the free one is fine)
-2. Set it in your terminal. Pick your system.
+Make a key at https://aistudio.google.com/apikey (the free one is fine). Give it to Gemini only where the official page says to. Never save the key inside this folder or paste it into a file the agent can read.
 
-Mac or Linux (Terminal):
+## Step 3: Open the kit folder
 
-```
-export GEMINI_API_KEY="paste-your-key-here"
-```
+Unzip the kit and open that one folder in Gemini. If it asks whether you trust the folder, say yes only if it's the folder you just unzipped. Trusting it lets Gemini read and edit files there. This kit includes a settings file that tells Gemini to read `AGENTS.md`.
 
-Windows (PowerShell):
-
-```
-$env:GEMINI_API_KEY="paste-your-key-here"
-```
-
-This lasts until you close the window.
-
-Never save the key inside this folder or paste it into a file the agent can read.
-
-## Step 3: Open your agent's folder
-
-```
-cd path/to/your/agent-folder
-gemini
-```
-
-Windows PowerShell: type `gemini.cmd` instead of `gemini`.
-
-Gemini CLI normally reads a file called `GEMINI.md`. This kit includes `.gemini/settings.json`, which tells it to read `AGENTS.md` instead. If it asks whether you trust the folder, say yes only if this is the folder you just unzipped. Trusting it lets Gemini read and edit files there.
-
-It then asks how you want to sign in. Pick **Use Gemini API Key**. It shows a box for the key. If your key isn't filled in, paste it, then confirm. Wait until you see the normal prompt where you can type. Don't paste anything else before that.
+Pick **Use Gemini API Key** if it asks how you want to sign in. Wait until you see the normal prompt where you can type before you paste anything.
 
 ## Step 4: First run
 
-Only once you're signed in and see the normal prompt, paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files, approve. When it's done, open `USER.md` and see your own words in it.
+Paste the prompt from `SETUP-PROMPT.md`. Answer its questions. When it asks to edit files or run something, read what it wants and approve only if you understand it. Keep the approval prompts on. When it's done, open `USER.md` and see your own words in it.
+
+The kit has a few small helper scripts. Your agent runs them, not you. If one needs Python and your computer doesn't have it, the agent will tell you in plain words and walk you through it.
 
 ## Step 5: Make it do something real
 
@@ -85,9 +40,9 @@ You'll see a new `plan.md` appear. That's an agent working on your files.
 
 ## Step 6: Tomorrow
 
-Type `/quit`. Set your key again (same command as Step 2) if you opened a new terminal. Open `gemini` (Windows: `gemini.cmd`) in the same folder and ask: "What do you know about me?"
+Close it. Open the same folder in it again and ask: "What do you know about me?"
 
 ## If something's off
 
-- It says it can't find `AGENTS.md`: you're in the wrong folder, or you skipped the trust prompt.
+- It says it can't find `AGENTS.md`: you opened the wrong folder, or you skipped the trust prompt.
 - A "503" or "overloaded" error: wait a minute and send it again. It's Google's side.
