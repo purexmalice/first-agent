@@ -1,5 +1,8 @@
 # Make your first agent with Codex (ChatGPT)
 
+Get it from the official page: https://learn.chatgpt.com/docs/codex/cli
+The command in Step 1 is the same one that page gives.
+
 Codex is OpenAI's agent. It comes with your ChatGPT plan, so there's nothing extra to buy. You can use the Codex app or the terminal version. Both read the same folder.
 
 ## Step 1: Install

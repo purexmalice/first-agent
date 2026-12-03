@@ -1,6 +1,6 @@
 # Sources
 
-Every install command and file rule in this kit was checked against these pages on 2026-11-30.
+Every install command and file rule in this kit was checked against these pages on 2026-11-30. The install commands in the guides were re-checked against each vendor's live install page on 2026-12-02.
 
 ## Claude Code
 - https://code.claude.com/docs/en/quickstart (install: `curl -fsSL https://claude.ai/install.sh | bash`, sign in with your Claude plan)
@@ -19,11 +19,11 @@ Every install command and file rule in this kit was checked against these pages 
 
 ## Grok Build
 - https://grok.com/news/grok-build-cli (announcement, SuperGrok and X Premium Plus, early beta)
-- https://x.ai/cli (install script, `curl -fsSL https://x.ai/cli/install.sh | bash`)
+- https://docs.grok.com/build/overview (install, `curl -fsSL https://x.ai/cli/unified/install.sh | bash`)
 - https://docs.grok.com/build/overview.md
 - The docs that install with the tool: getting started, authentication, project rules (reads AGENTS.md in trusted folders), headless mode (`grok -p`, `--trust`)
 
 ## Hermes Agent
-- https://hermes-agent.nousresearch.com/docs/ (install script, `hermes setup` free route; `hermes setup --portal` is the paid Nous Portal option)
+- https://hermes-agent.nousresearch.com/docs/getting-started/installation (install script, `hermes setup` free route; `hermes setup --portal` is the paid Nous Portal option)
 - https://hermes-agent.nousresearch.com/docs/user-guide/cli (`hermes`, `hermes -z`, `hermes model`)
 - https://hermes-agent.nousresearch.com/docs/user-guide/features/context-files (reads AGENTS.md from the project folder)

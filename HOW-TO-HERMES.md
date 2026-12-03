@@ -1,5 +1,8 @@
 # Make your first agent with Hermes Agent
 
+Get it from the official page: https://hermes-agent.nousresearch.com/docs/getting-started/installation
+The command in Step 1 is the same one that page gives.
+
 Hermes Agent is an open source agent from Nous Research. It's free to install, and it has a free way to start. You can also choose a different AI model later. That makes it the pick if you don't have a ChatGPT, Claude or Grok plan.
 
 ## Step 1: Install

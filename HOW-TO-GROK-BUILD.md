@@ -1,5 +1,8 @@
 # Make your first agent with Grok Build
 
+Get it from the official page: https://docs.grok.com/build/overview
+The command in Step 1 is the same one that page gives.
+
 Grok Build is xAI's terminal agent. It's in early beta and it's open to SuperGrok and X Premium Plus subscribers.
 
 ## Step 1: Install
@@ -7,13 +10,13 @@ Grok Build is xAI's terminal agent. It's in early beta and it's open to SuperGro
 Terminal, Mac or Linux:
 
 ```
-curl -fsSL https://x.ai/cli/install.sh | bash
+curl -fsSL https://x.ai/cli/unified/install.sh | bash
 ```
 
 Windows PowerShell:
 
 ```
-irm https://x.ai/cli/install.ps1 | iex
+irm https://x.ai/cli/unified/install.ps1 | iex
 ```
 
 Open a new terminal window, then check it worked:
@@ -72,4 +75,4 @@ Close it. Run `grok` again in the same folder and ask: "What do you know about m
 ## If something's off
 
 - "Not signed in": run `grok login`.
-- Your plan doesn't show Grok Build yet: it's a beta, and access can change. Check https://x.ai/cli.
+- Your plan doesn't show Grok Build yet: it's a beta, and access can change. Check https://docs.grok.com/build/overview.

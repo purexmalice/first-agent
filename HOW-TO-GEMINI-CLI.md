@@ -1,5 +1,8 @@
 # Make your first agent with Gemini CLI
 
+Get it from the official page: https://github.com/google-gemini/gemini-cli
+The command in Step 1 is the same one that page gives.
+
 Gemini CLI is Google's open source terminal agent.
 
 **Read this first.** Since June 18, 2026, Google's own docs say free Gemini CLI use and Google AI Pro or Ultra plans moved to a different tool, Antigravity CLI (`agy`). Gemini CLI still works with a Gemini API key. A free key from Google AI Studio worked in our test, though Google's current docs lean toward paid keys for Gemini CLI, so expect it to change. Limits: Google's pricing page listed a free daily limit on the Flash model when we checked (about 250 requests a day), but limits change and vary by model and project, so check AI Studio for yours. A paid key raises the limits, though they still vary by model and tier (AI Studio shows yours). Google's pages don't spell out the free key since June 18. Our test on Gemini CLI 0.71.1 signed in with one and then hit the free daily limit. If you only have a Google AI Pro or Ultra plan, or want to sign in with your Google account, use Antigravity CLI instead. It reads `AGENTS.md` too, but this kit hasn't been tested on it.

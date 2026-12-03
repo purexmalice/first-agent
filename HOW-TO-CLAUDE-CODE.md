@@ -1,5 +1,8 @@
 # Make your first agent with Claude Code
 
+Get it from the official page: https://code.claude.com/docs/en/quickstart
+The command in Step 1 is the same one that page gives.
+
 Claude Code is Anthropic's agent. It signs in with a paid Claude plan (Pro, Max, Team or Enterprise) or a Claude Console account.
 
 On Claude Free? Claude Code isn't included. Open `README.md` and pick a free agent, like Hermes, instead.
