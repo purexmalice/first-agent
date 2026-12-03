@@ -70,3 +70,5 @@ It's free. Share the download link with anyone who wants their first agent. Once
 ## Who made this
 
 Electric Head (electrichead.ai). First Agent is a free kit.
+
+It's open source. Read every word, or fork it: https://github.com/purexmalice/first-agent
